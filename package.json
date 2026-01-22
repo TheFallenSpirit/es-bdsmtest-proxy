@@ -1,0 +1,16 @@
+{
+	"name": "es-bdsmtest-proxy",
+	"type": "module",
+	"main": "app.ts",
+	"scripts": {
+		"start": "node -r dotenv/config app.js"
+	},
+	"license": "MIT",
+	"packageManager": "pnpm@10.26.1",
+	"dependencies": {
+		"@types/node": "^25.0.9",
+		"dotenv": "^17.2.3",
+		"fastify": "^5.7.1",
+		"typescript": "^5.9.3"
+	}
+}
